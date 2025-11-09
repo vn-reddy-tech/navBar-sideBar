@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .dropbtn {
+        cursor: pointer;
+        font-size: 16px;
+        padding: 16px;
+        color: white;
+        background-color: #3498db;
+        border: none;
+    }
+
+    .dropbtn:hover , .dropbtn:focus{
+        background-color: #2980B9;
+    }
+
+    .dropdown{
+        position: relative;
+        display: inline-block;
+    }
+
+    .dropdown-content {
+        display: none;
+  position: absolute;
+  background-color: #f1f1f1;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  z-index: 1;
+    }
+
+   .dropdown-content a {
+    text-align: center;
+    text-decoration: none;
+    padding: 12px 16px;
+    display: block;
+}
+
+    .dropdown-content a:hover {background-color: #ddd;}
+
+.show {display:block;}
+</style>
+<body>
+    <div class="dropdown">
+        <button class="dropbtn" onclick="myFunction()">
+            Button
+        </button>
+        <div id="mydropdown" class="dropdown-content">
+            <a href="#">link 1</a>
+            <a href="#">link 2</a>
+            <a href="#">link 3</a>
+        </div>
+    </div>
+</body>
+
+<script>
+    function myFunction() {
+        document.getElementById("mydropdown").classList.toggle("show");
+
+    }
+
+  window.onclick = function(event) {
+    if (!event.target.matches('.dropbtn')) {
+        var dropdowns = document.getElementsByClassName("dropdown-content");
+        for (var i = 0; i < dropdowns.length; i++) {
+            var openDropdown = dropdowns[i];
+            if (openDropdown.classList.contains('show')) {
+                openDropdown.classList.remove('show');
+            }
+        }
+    }
+}
+
+</script>
+</html>

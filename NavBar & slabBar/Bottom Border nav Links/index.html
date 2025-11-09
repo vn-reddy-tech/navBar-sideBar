@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<Style>
+    .navbar{
+        background-color: #777;
+        overflow: hidden;
+        width: 50%;
+    }
+
+    .navbar a{
+        float: left;
+        text-align: center;
+        text-decoration: none;
+        color: #f2f2f2;
+        padding: 12px 14px;
+        font-size: 17px;
+        border-bottom: 3px solid transparent;
+        display: block;
+    }
+
+    .navbar a:hover{
+        border-bottom: 3px solid skyblue;
+    }
+
+    .navbar a.Active {
+     border-bottom: 3px solid salmon;
+    }
+</Style>
+
+<body>
+    <div class="navbar">
+        <a href="#home" class="Active">Home</a>
+        <a href="#server">Server</a>
+        <a href="#Contact">Contact</a>
+        <a href="#Service">Service</a>
+        <a href="#News">News</a>
+    </div>
+</body>
+</html>

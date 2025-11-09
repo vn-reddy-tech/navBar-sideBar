@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    #mySidenav a{
+        position: absolute;
+        left: -80px;
+        text-decoration: none;
+        padding: 15px;
+        transition: 0.3s;
+        width:100px;
+        color: white;
+        font-size: 20px;
+        border-radius: 12px 0 0 5px;
+    }
+
+    #mySidenav a:hover{
+        left: 0;
+    }
+    #about {
+        top: 20px;
+        background-color: aqua;
+    }
+
+    #contact {
+        top: 80px;
+        background-color: indianred;
+    }
+
+    #project {
+        top: 140px;
+        background-color: khaki;
+    }
+
+    #blog {
+        top: 200px;
+        background-color: sandybrown;
+    }
+</style>
+<body>
+    <div id="mySidenav" class="sidenav">
+        <a href="#" id="about">About</a>
+        <a href="#" id="contact">contact</a>
+        <a href="#" id="project">Project</a>
+        <a href="#" id="blog">Blog</a>
+    </div>
+</body>
+</html>

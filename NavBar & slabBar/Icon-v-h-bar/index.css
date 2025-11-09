@@ -1,0 +1,44 @@
+.icon-bar{
+    margin-top: 120px;
+    width: 120px;
+    height: 60%;
+    background-color: aqua;
+}
+
+.icon-bar a{
+    display: block;
+    text-align: center;
+    color: white;
+    padding: 16px;
+    font-size: 36px;
+    transition: all 0.3 ease;
+}
+
+.icon-bar a:hover{
+    background-color: gold;
+}
+
+.active {
+    background-color: orangered;
+}
+
+.icon-bar2{
+    width: 100%;
+    overflow: auto;
+    background-color: aqua;
+
+}
+
+.icon-bar2 a{
+    float: left;
+    width: 20%;
+    padding: 12px 0;
+    color: white;
+    font: 36px;
+    transition: all 0.3 ease;
+    font-size: 35px;
+}
+
+.icon-bar2 a:hover{
+    background-color: goldenrod;
+}
